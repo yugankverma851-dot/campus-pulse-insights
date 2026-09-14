@@ -35,9 +35,6 @@ export function CampusSceneFallback({ animated = true }: { animated?: boolean })
       <rect width="100" height="100" fill="#0b0e14" />
       <rect width="100" height="100" fill="url(#cp-glow)" />
       {Array.from({ length: 11 }).map((_, i) => (
-        <g key={i} stroke="#2a3purple" />
-      ))}
-      {Array.from({ length: 11 }).map((_, i) => (
         <g key={`g-${i}`}>
           <line x1={i * 10} y1="0" x2={i * 10} y2="100" stroke="#16202f" strokeWidth="0.2" />
           <line x1="0" y1={i * 10} x2="100" y2={i * 10} stroke="#16202f" strokeWidth="0.2" />
