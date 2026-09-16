@@ -45,13 +45,13 @@ export function Navbar() {
         </nav>
 
         <div className="flex items-center gap-2">
-          <Link
-            to="/auth"
+          <a
+            href="/auth"
             data-cursor="magnetic"
             className="hidden rounded-full border border-border-strong px-4 py-2 text-[13px] font-medium transition-colors duration-300 hover:bg-surface-raised sm:inline-flex"
           >
             Enter Campus <span aria-hidden="true" className="ml-1.5">→</span>
-          </Link>
+          </a>
           <button
             type="button"
             onClick={() => setOpen((v) => !v)}
@@ -77,13 +77,13 @@ export function Navbar() {
                 {link.label}
               </a>
             ))}
-            <Link
-              to="/auth"
+            <a
+              href="/auth"
               onClick={() => setOpen(false)}
               className="mt-2 rounded-full bg-primary px-4 py-2.5 text-center text-sm font-medium text-primary-foreground"
             >
               Enter Campus →
-            </Link>
+            </a>
           </nav>
         </div>
       ) : null}
